@@ -403,6 +403,8 @@ textarea.field { min-height: 120px; resize: vertical; }
 .form__done { text-align: center; padding: 30px 0 10px; }
 .form__done .logo { font-size: 90px; color: #0a0a0a; }
 .form__done p { font-size: 19px; margin-top: 16px; }
+/* @soma______studio: underscores overlap slightly so they join into one line, whatever the letter-spacing */
+.ig-us { letter-spacing: -0.12em; padding-right: 0.12em; }
 
 /* footer */
 .footer { padding: clamp(44px, 6vw, 80px) var(--gutter) 28px; }

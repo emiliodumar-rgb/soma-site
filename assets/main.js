@@ -61,7 +61,8 @@
 
   /* instagram + email links from data.js */
   $$("[data-ig]").forEach((a) => { a.href = S.instagramUrl; a.target = "_blank"; a.rel = "noopener"; });
-  $$("[data-ig-handle]").forEach((el) => (el.textContent = "@" + S.instagramHandle));
+  // the handle's run of underscores is drawn tight so it reads as one unbroken line
+  $$("[data-ig-handle]").forEach((el) => (el.innerHTML = "@" + S.instagramHandle.replace(/_+/g, (u) => `<span class="ig-us">${u}</span>`)));
   $$("[data-email]").forEach((a) => { a.href = "mailto:" + S.email; if (!a.children.length) a.textContent = S.email; });
 
   /* logo: three marks that hard-cut between each other */
@@ -451,6 +452,8 @@
       }
       form.classList.add("hidden");
       const done = $(".form__done");
+      // only the thank-you stays: hide the "Book a shoot." heading and intro line too
+      $$(".book__inner > .h-lg, .book__sub").forEach((el) => el.classList.add("hidden"));
       done.classList.remove("hidden");
       // the form is tall, so bring the thank-you message into view once it collapses
       done.scrollIntoView({ block: "center" });
