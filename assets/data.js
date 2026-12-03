@@ -61,7 +61,11 @@ window.SOMA = {
       slug: "yo-chi",
       name: "Yo-Chi",
       cover: "emiliodumar-yochi-20.jpg",
-      images: ["emiliodumar-yochi-20.jpg", "emiliodumar-yochi-36.jpg"]
+      images: [
+        "emiliodumar-yochi-20.jpg", "yochi-peach-3.jpg", "yochi-peach-12.jpg", "yochi-peach-21.jpg",
+        "emiliodumar-yochi-36.jpg", "yochi-peach-1.jpg", "yochi-peach-26.jpg", "yochi-peach-30.jpg",
+        "yochi-peach-116.jpg", "yochi-peach-24.jpg", "yochi-peach-5.jpg", "yochi-peach-38.jpg", "yochi-peach-34.jpg"
+      ]
     },
     {
       slug: "melbourne-fashion-week",
@@ -193,6 +197,10 @@ window.SOMA.SIZES = {
   "emiliodumar-sunnyside-april-79.jpg": [1000, 1500],
   "emiliodumar-yochi-20.jpg": [1125, 1500],
   "emiliodumar-yochi-36.jpg": [1500, 1010],
+  "yochi-peach-3.jpg": [1010, 1500], "yochi-peach-12.jpg": [1500, 1010], "yochi-peach-21.jpg": [1010, 1500],
+  "yochi-peach-1.jpg": [1010, 1500], "yochi-peach-26.jpg": [1010, 1500], "yochi-peach-30.jpg": [1500, 1010],
+  "yochi-peach-116.jpg": [1000, 1500], "yochi-peach-24.jpg": [1010, 1500], "yochi-peach-5.jpg": [1500, 1010],
+  "yochi-peach-38.jpg": [1500, 1010], "yochi-peach-34.jpg": [1500, 1010],
   "grey-and-bliss-10.jpg": [1000, 1500],
   "grey-and-bliss-14.jpg": [1125, 1500],
   "grey-and-bliss-20.jpg": [1000, 1500],
