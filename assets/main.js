@@ -61,6 +61,7 @@
 
   /* instagram + email links from data.js */
   $$("[data-ig]").forEach((a) => { a.href = S.instagramUrl; a.target = "_blank"; a.rel = "noopener"; });
+  $$("[data-fb]").forEach((a) => { if (!S.facebookUrl) { a.hidden = true; return; } a.href = S.facebookUrl; a.target = "_blank"; a.rel = "noopener"; });
   // the handle's run of underscores is drawn tight so it reads as one unbroken line
   $$("[data-ig-handle]").forEach((el) => (el.innerHTML = "@" + S.instagramHandle.replace(/_+/g, (u) => `<span class="ig-us">${u}</span>`)));
   $$("[data-email]").forEach((a) => { a.href = "mailto:" + S.email; if (!a.children.length) a.textContent = S.email; });

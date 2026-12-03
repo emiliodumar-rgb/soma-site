@@ -10,6 +10,7 @@ window.SOMA = {
   siteUrl: "https://somacreativeagency.com",
   instagramHandle: "soma______studio",
   instagramUrl: "https://www.instagram.com/soma______studio/",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61597202309299",
   email: "hello@somacreativeagency.com",
   location: "Melbourne, AU",
 
