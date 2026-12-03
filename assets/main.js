@@ -450,7 +450,10 @@
         location.href = `mailto:${S.email}?subject=${encodeURIComponent("Shoot enquiry: " + (data.get("business") || data.get("first_name") || ""))}&body=${encodeURIComponent(lines.join("\n"))}`;
       }
       form.classList.add("hidden");
-      $(".form__done").classList.remove("hidden");
+      const done = $(".form__done");
+      done.classList.remove("hidden");
+      // the form is tall, so bring the thank-you message into view once it collapses
+      done.scrollIntoView({ block: "center" });
     });
   }
 
