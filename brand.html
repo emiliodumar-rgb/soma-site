@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SOMA Logo Sheet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@700;900&family=Bagel+Fat+One&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <style>
+    :root { --soma: #D63A1A; }
+    * { margin: 0; box-sizing: border-box; }
+    body { background: #0a0a0a; color: #f5f1ea; font-family: Archivo, sans-serif; }
+    .tile { width: 1080px; height: 1080px; display: grid; place-items: center; background: #0a0a0a; color: var(--soma); }
+    .tile.red { background: var(--soma); color: #0a0a0a; }
+    .a { font-family: Anton; font-size: 330px; letter-spacing: .02em; }
+    .b { font-family: "Permanent Marker"; font-size: 330px; transform: rotate(-6deg); }
+    .c { font-family: "Bagel Fat One"; font-size: 320px; letter-spacing: -.02em; }
+    body:not(.single) { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px; }
+    body:not(.single) .tile { width: 340px; height: 340px; border-radius: 50%; }
+    body:not(.single) .a, body:not(.single) .b, body:not(.single) .c { font-size: 100px; }
+  </style>
+</head>
+<body>
+  <div class="tile" id="a"><span class="a">SOMA</span></div>
+  <div class="tile" id="b"><span class="b">soma</span></div>
+  <div class="tile" id="c"><span class="c">soma</span></div>
+  <div class="tile red" id="a-red"><span class="a">SOMA</span></div>
+  <div class="tile red" id="b-red"><span class="b">soma</span></div>
+  <div class="tile red" id="c-red"><span class="c">soma</span></div>
+  <script>
+    // brand.html?v=b  → shows just that logo at 1080×1080 (used to export PNGs)
+    const v = new URLSearchParams(location.search).get("v");
+    if (v) { document.body.classList.add("single"); document.querySelectorAll(".tile").forEach(t => { if (t.id !== v) t.remove(); }); }
+  </script>
+</body>
+</html>

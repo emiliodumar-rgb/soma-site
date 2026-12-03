@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOMA | Brand, Lifestyle &amp; Event Photography Studio, Melbourne</title>
+  <meta name="description" content="SOMA is a Melbourne creative studio shooting brands, lifestyle, events, personal branding and hospitality. Shoot with us. Book now.">
+  <meta property="og:title" content="SOMA Creative Studio">
+  <meta property="og:description" content="Brand, lifestyle &amp; event photography, Melbourne. Shoot with us.">
+  <meta property="og:image" content="https://somacreativeagency.com/images/bkb-revision-55.jpg">
+  <meta property="og:url" content="https://somacreativeagency.com/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://somacreativeagency.com/">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <script>try{if(sessionStorage.getItem("soma-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@800;900&family=Bagel+Fat+One&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=29">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <nav class="nav__links" aria-label="Main">
+      <a href="#work-with-us">Work with us.</a>
+      <a href="#about" class="nav__about">About.</a>
+      <a href="#services">Services.</a>
+    </nav>
+    <a class="nav__logo" href="index.html" aria-label="SOMA home"><span data-logo></span></a>
+    <div class="nav__links nav__right">
+      <a data-ig class="nav__ig" aria-label="SOMA on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <button class="theme-dot" type="button" aria-label="Lights on (light mode)"></button>
+    </div>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- MOBILE SIDE MENU -->
+  <div class="drawer-scrim" data-drawer-close></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <button class="drawer__close" type="button" data-drawer-close aria-label="Close menu">✕</button>
+    <nav class="drawer__links">
+      <a href="#work-with-us">Work with us.</a>
+      <a href="#about">About.</a>
+      <a href="#services">Services.</a>
+    </nav>
+    <div class="drawer__foot">
+      <a data-ig class="drawer__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg><span data-ig-handle></span></a>
+      <label class="drawer__theme"><button class="theme-dot" type="button"></button><span>Light / dark</span></label>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO: sliding rows of photos -->
+    <section class="hero" aria-label="SOMA, a creative studio">
+      <div class="hero__rows" data-hero-rows aria-hidden="true"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <h1><span data-logo></span></h1>
+        <a class="pill pill--big pill--down" href="#work-with-us">Work with us! <span class="arrow">↓</span></a>
+      </div>
+    </section>
+
+    <!-- BRANDS WE'VE WORKED WITH (logos set in data.js) -->
+    <section class="brands" aria-label="Brands we've worked with">
+      <div class="brands__track" data-brands></div>
+    </section>
+
+    <!-- SHOOT WITH US -->
+    <section class="section" id="work-with-us">
+      <div class="shoot">
+        <div class="shoot__copy">
+          <h2 class="h-xl">Shoot<br>with us.</h2>
+          <p class="lede">A creative studio with over 5 years of experience in photography &amp; creative direction. We know how to show off your brand <em>(and take a good photo or two).</em></p>
+          <a class="pill pill--big" href="#book">Book now <span class="arrow">→</span></a>
+        </div>
+        <div class="shoot__media">
+          <a class="sticker" href="#book">Book<br>a shoot<br>✺</a>
+          <div class="flicker" data-flicker></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAST CLIENTS -->
+    <section class="section" id="work">
+      <div class="work__head">
+        <h2 class="h-lg">The work.</h2>
+        <a class="pill" href="#book">Your brand next? <span class="arrow">→</span></a>
+      </div>
+      <div class="clients" data-clients></div>
+    </section>
+
+    <!-- MOSAIC (reshuffled on every page load) -->
+    <div class="mosaic-head">
+      <h2 class="h-lg">Fresh off<br>the press.</h2>
+    </div>
+    <div class="mosaic-wrap">
+      <div class="mosaic" data-mosaic></div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about">
+        <div class="about__head">
+          <h2 class="h-lg">Hi, we're<br>SOMA.</h2>
+          <img class="side-img" src="images/sm/naturium-122.jpg" width="1000" height="1500" alt="Pink cocktails raised for a cheers at a Naturium event" loading="lazy">
+        </div>
+        <div class="about__copy">
+          <img class="about__wine" src="images/sm/emiliodumar-eba-pct-photos-218.jpg" width="1200" height="1500" alt="Two glasses of red wine clinking" loading="lazy">
+          <p class="lede">Melbourne-based creative studio shooting brands, lifestyle &amp; events (with a soft spot for food).</p>
+          <p>Our goal is to make the process simple and the results exciting. You bring the brand (and the vibe), we bring the lights, the props, the creative direction and an embarrassing amount of enthusiasm.</p>
+          <a class="pill" href="#book">Book now <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <h2 class="h-lg">Services.</h2>
+      <div class="svc">
+        <div>
+          <h3 class="svc__title">Photography</h3>
+          <ul class="services">
+            <li><b>Brand &amp; lifestyle</b><span>Clean, considered campaigns and social content that make your brand look its best.</span></li>
+            <li><b>Events &amp; activations</b><span>Launches, parties, fashion week. The people, the moments, the details.</span></li>
+            <li><b>Personal branding</b><span>Portraits that actually feel like you, for founders and creatives.</span></li>
+            <li><b>Food &amp; hospitality</b><span>We come to you. Menu shots, the space, the team, the buzz of service.</span></li>
+            <li><b>Studio product</b><span>Clean, punchy product &amp; packaging shots for web, ads and wholesale.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="svc__title">Branding</h3>
+          <ul class="services">
+            <li><b>Website design &amp; build</b><span>Simple, fast sites that show off your brand and turn visitors into bookings. Like this one.</span></li>
+            <li><b>Logos &amp; brand identity</b><span>A look that matches your photos, from the logo to the colours to the fonts.</span></li>
+          </ul>
+          <img class="side-img side-img--svc" src="images/sm/bkb-revision-188.jpg" width="1000" height="1500" alt="Baker Bleu team carrying stacks of branded blue boxes" loading="lazy">
+        </div>
+      </div>
+
+      <!-- "Sites we've built." list goes back here once there are 2 client sites to show -->
+    </section>
+
+    <!-- RETAINERS -->
+    <section class="section" id="retainers">
+      <div class="retainer">
+        <div class="retainer__head">
+          <h2 class="h-lg">Need content<br>often?</h2>
+          <img class="side-img" src="images/sm/naturium-4.jpg" width="1000" height="1500" alt="Naturium skincare range styled with gift boxes" loading="lazy">
+        </div>
+        <div class="retainer__copy">
+          <img class="tuck tuck--left" src="images/sm/naturium-4.jpg" width="1000" height="1500" alt="" loading="lazy">
+          <p class="lede">No worries. We offer monthly retainers, adjustable to your needs.</p>
+          <p>Built for brands &amp; businesses that need a constant flow of content without the big campaign overhead.</p>
+          <ul class="services">
+            <li><b>A shoot every month</b><span>The same team every time, on a day that suits you.</span></li>
+            <li><b>Planned with you</b><span>We map out the month's content before we shoot, so every shot has a job.</span></li>
+            <li><b>Know what you get</b><span>A set amount of content each month, agreed upfront. Anything extra is quoted separately.</span></li>
+            <li><b>Better rates</b><span>Retainers come in under our one-off shoot rates. 3 month minimum.</span></li>
+          </ul>
+          <a class="pill" href="#book" data-pick="Monthly retainer">Ask about retainers <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="section book" id="book">
+      <div class="book__inner">
+        <h2 class="h-lg">Book a shoot.</h2>
+        <p class="book__sub">Tell us a bit about what you're cooking up and we'll come back with a quote, usually within a day.</p>
+
+        <form id="book-form" class="form" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="booking">
+          <p class="hidden"><label>Leave this empty <input name="bot-field"></label></p>
+          <input type="hidden" name="what_are_we_shooting">
+
+          <div class="row">
+            <input class="field" name="first_name" placeholder="First name" autocomplete="given-name" required>
+            <input class="field" name="last_name" placeholder="Last name" autocomplete="family-name">
+          </div>
+          <input class="field" type="email" name="email" placeholder="Email" autocomplete="email" required>
+          <div class="row">
+            <input class="field" name="business" placeholder="Business name" autocomplete="organization">
+            <input class="field" name="instagram" placeholder="Your instagram @handle">
+          </div>
+
+          <fieldset>
+            <legend>What can we help with?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" data-shooting value="Brand / lifestyle"><span>Brand / lifestyle</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Event / activation"><span>Event / activation</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Personal brand"><span>Personal brand</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Restaurant / café"><span>Restaurant / café</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Product / packaging"><span>Product / packaging</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Website"><span>Website</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Branding / logo"><span>Branding / logo</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Monthly retainer"><span>Monthly retainer</span></label>
+              <label class="chip"><input type="checkbox" data-shooting value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Roughly how big is the shoot? <small>(best guess is fine)</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="shoot_size" value="A few hero shots"><span>A few hero shots</span></label>
+              <label class="chip"><input type="radio" name="shoot_size" value="Half day"><span>Half a day</span></label>
+              <label class="chip"><input type="radio" name="shoot_size" value="Full day or more"><span>The whole shebang <small>full day+</small></span></label>
+              <label class="chip"><input type="radio" name="shoot_size" value="No idea, help me out"><span>No idea, help!</span></label>
+            </div>
+          </fieldset>
+
+          <textarea class="field" name="message" placeholder="Tell us about your brand, business or product and how you'd like SOMA to help."></textarea>
+          <input class="field" name="shoot_day" placeholder="Do you have a shoot day in mind?">
+
+          <fieldset>
+            <legend>Do you need us to source models / talent?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="models" value="Yes"><span>Yes please</span></label>
+              <label class="chip"><input type="radio" name="models" value="No"><span>No thanks</span></label>
+              <label class="chip"><input type="radio" name="models" value="Not sure"><span>Not sure</span></label>
+            </div>
+          </fieldset>
+
+          <button class="form__submit" type="submit">Book now.</button>
+          <p class="form__fine">Prefer email? <a data-email></a></p>
+        </form>
+
+        <div class="form__done hidden" role="status">
+          <span data-logo></span>
+          <p><strong>Sweet. Got it!</strong><br>We'll be in touch within a day. In the meantime, come say hi on Instagram <a data-ig data-ig-handle style="text-decoration:underline"></a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a class="footer__cta" href="#book">
+      <p class="h-xl">Shoot with us. <span class="red">Book now →</span></p>
+    </a>
+    <div class="footer__row">
+      <span data-logo></span>
+      <div class="footer__links">
+        <a data-ig data-ig-handle></a>
+        <a data-email></a>
+        <span class="muted">Melbourne, AU</span>
+      </div>
+      <span class="muted">© 2026 SOMA Studio</span>
+    </div>
+  </footer>
+
+  <a class="pill float-cta" href="#book"><span class="dot"></span>Book a shoot</a>
+
+  <script src="assets/data.js?v=28"></script>
+  <script src="assets/main.js?v=29"></script>
+</body>
+</html>

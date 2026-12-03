@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- this page can be served from any broken address, so every link and photo resolves from the site root -->
+  <base href="/">
+  <title>Wrong turn | SOMA Creative Studio</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <script>try{if(sessionStorage.getItem("soma-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@800;900&family=Bagel+Fat+One&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=29">
+</head>
+<body>
+
+  <header class="nav">
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html#work-with-us">Work with us.</a>
+      <a href="index.html#about" class="nav__about">About.</a>
+      <a href="index.html#services">Services.</a>
+    </nav>
+    <a class="nav__logo" href="index.html" aria-label="SOMA home"><span data-logo></span></a>
+    <div class="nav__links nav__right">
+      <a data-ig class="nav__ig" aria-label="SOMA on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <button class="theme-dot" type="button" aria-label="Lights on (light mode)"></button>
+    </div>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- MOBILE SIDE MENU -->
+  <div class="drawer-scrim" data-drawer-close></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <button class="drawer__close" type="button" data-drawer-close aria-label="Close menu">✕</button>
+    <nav class="drawer__links">
+      <a href="index.html#work-with-us">Work with us.</a>
+      <a href="index.html#about">About.</a>
+      <a href="index.html#services">Services.</a>
+    </nav>
+    <div class="drawer__foot">
+      <a data-ig class="drawer__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg><span data-ig-handle></span></a>
+      <label class="drawer__theme"><button class="theme-dot" type="button"></button><span>Light / dark</span></label>
+    </div>
+  </aside>
+
+  <main>
+    <section class="section lost">
+      <div class="shoot">
+        <div class="shoot__copy">
+          <p class="lost__code">404</p>
+          <h1 class="h-xl">Wrong<br>turn.</h1>
+          <p class="lede">This page doesn't exist <em>(or it's out on a shoot).</em> Let's get you back on track.</p>
+          <a class="pill pill--big" href="index.html">Back home <span class="arrow">→</span></a>
+          <p class="lost__alt">Or jump to <a href="index.html#work">the work</a> or <a href="index.html#book">book a shoot</a>.</p>
+        </div>
+        <div class="shoot__media">
+          <div class="flicker" data-flicker></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" style="padding-top:0">
+    <div class="footer__row" style="margin-top:0">
+      <span data-logo></span>
+      <div class="footer__links">
+        <a data-ig data-ig-handle></a>
+        <a data-email></a>
+        <span class="muted">Melbourne, AU</span>
+      </div>
+      <span class="muted">© 2026 SOMA Studio</span>
+    </div>
+  </footer>
+
+  <script src="assets/data.js?v=28"></script>
+  <script src="assets/main.js?v=29"></script>
+</body>
+</html>

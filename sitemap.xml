@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SOMA sitemap (somacreativeagency.com). -->
+<!-- New client? Add a <url> for project.html?c=<slug>. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://somacreativeagency.com/</loc><lastmod>2026-11-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=baker-bleu</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=yo-chi</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=melbourne-fashion-week</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=sunnyside</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=naturium</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=edlyn-foods</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=made-for</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=grey-and-bliss</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://somacreativeagency.com/project.html?c=bone-roasters</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+</urlset>

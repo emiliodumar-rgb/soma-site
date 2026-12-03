@@ -1,0 +1,7 @@
+# SOMA (somacreativeagency.com)
+User-agent: *
+Allow: /
+Disallow: /brand.html
+Disallow: /404.html
+
+Sitemap: https://somacreativeagency.com/sitemap.xml
