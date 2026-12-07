@@ -109,6 +109,21 @@ window.SOMA = {
       ]
     },
     {
+      // Coppersmith Hotel, South Melbourne (shot with Studio Still, Sep 2026)
+      slug: "coppersmith",
+      name: "Coppersmith",
+      cover: "coppersmith-23.jpg",
+      images: [
+        "coppersmith-23.jpg", "coppersmith-29.jpg", "coppersmith-8.jpg",
+        "coppersmith-59.jpg", "coppersmith-46.jpg", "coppersmith-25.jpg",
+        "coppersmith-2.jpg", "coppersmith-72.jpg", "coppersmith-85.jpg",
+        "coppersmith-48.jpg", "coppersmith-43.jpg", "coppersmith-94.jpg",
+        "coppersmith-20.jpg", "coppersmith-64.jpg", "coppersmith-51.jpg",
+        "coppersmith-104.jpg", "coppersmith-76.jpg", "coppersmith-32.jpg",
+        "coppersmith-89.jpg"
+      ]
+    },
+    {
       slug: "edlyn-foods",
       name: "Edlyn Foods",
       cover: "emiliodumar-edlyn-nov-147.jpg",
@@ -157,6 +172,13 @@ window.SOMA.ALL = [...new Set(window.SOMA.CLIENTS.flatMap(c => c.images))];
 
 // Photo sizes [width, height] so the page can reserve space before photos load
 window.SOMA.SIZES = {
+  "coppersmith-23.jpg": [1000, 1500], "coppersmith-29.jpg": [1000, 1500], "coppersmith-8.jpg": [1000, 1500],
+  "coppersmith-59.jpg": [1000, 1500], "coppersmith-46.jpg": [1000, 1500], "coppersmith-25.jpg": [1000, 1500],
+  "coppersmith-2.jpg": [1000, 1500], "coppersmith-72.jpg": [1000, 1500], "coppersmith-85.jpg": [1000, 1500],
+  "coppersmith-48.jpg": [1125, 1500], "coppersmith-43.jpg": [1000, 1500], "coppersmith-94.jpg": [1125, 1500],
+  "coppersmith-20.jpg": [1000, 1500], "coppersmith-64.jpg": [1000, 1500], "coppersmith-51.jpg": [1000, 1500],
+  "coppersmith-104.jpg": [1000, 1500], "coppersmith-76.jpg": [1125, 1500], "coppersmith-32.jpg": [1000, 1500],
+  "coppersmith-89.jpg": [1000, 1500],
   "bkb-film-14.jpg": [1500, 1010],
   "bkb-film-17.jpg": [1010, 1500],
   "bkb-film-40.jpg": [1500, 1010],

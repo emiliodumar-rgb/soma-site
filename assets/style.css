@@ -487,8 +487,11 @@ textarea.field { min-height: 120px; resize: vertical; }
   /* width: 100% so the photo frame (and the sticker on its corner) doesn't collapse to nothing */
   .shoot__media { width: 100%; max-width: 520px; justify-self: start; }
   .clients { grid-template-columns: repeat(2, 1fr); }
-  /* 9 clients leave a gap in 2 columns, so Grey & Bliss sits out on smaller screens */
-  .client[data-slug="grey-and-bliss"] { display: none; }
+}
+/* 10 clients: desktop shows 3 across, so Edlyn Foods (1 photo) sits out there to keep 3 full rows.
+   Tablet + phone (2 across) show all 10. Recheck this if clients are added or removed. */
+@media (min-width: 961px) {
+  .client[data-slug="edlyn-foods"] { display: none; }
 }
 @media (max-width: 640px) {
   :root { --nav-h: 56px; --gap: 5px; }
