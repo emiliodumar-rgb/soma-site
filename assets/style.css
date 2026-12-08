@@ -532,6 +532,9 @@ textarea.field { min-height: 120px; resize: vertical; }
   }
   .drawer__links a:active { color: #0a0a0a; }
   .drawer__foot { margin-top: auto; display: grid; gap: 20px; font-weight: 700; font-size: 15px; }
+  /* black stencil of two glasses clinking (from the Coppersmith shoot) fills the gap between links and footer */
+  .drawer__art { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 28px 0; }
+  .drawer__art img { width: min(74%, 240px); height: auto; max-height: 100%; object-fit: contain; }
   .drawer__ig { display: flex; align-items: center; gap: 10px; }
   .drawer__ig svg { width: 22px; height: 22px; }
   .drawer__theme { display: flex; align-items: center; gap: 14px; cursor: pointer; }
@@ -554,6 +557,8 @@ textarea.field { min-height: 120px; resize: vertical; }
     box-shadow: 0 10px 30px rgba(0,0,0,.4);
   }
   .tuck + .lede { margin-top: 0; }
+  /* the two intro paragraphs stay in the column beside the photo instead of a stray word wrapping under it */
+  .retainer__copy > p { display: flow-root; }
   .retainer__copy .services { clear: both; }
   .about__copy .pill { clear: both; }
 
@@ -572,6 +577,8 @@ textarea.field { min-height: 120px; resize: vertical; }
 
   /* photos */
   .mosaic { columns: 2; }
+  /* main.js starts the right-hand column here so the two CTA cards sit apart */
+  .mosaic > .col-break { break-before: column; -webkit-column-break-before: always; }
   .cta-tile { padding: 14px; }
   .cta-tile strong { font-size: 24px; }
   .cta-tile span { font-size: 12px; }

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" fill="#0a0a0a" aria-hidden="true">
+  <!-- Two wine glasses clinking, stencil style. Traced from the Coppersmith shoot (shot 63):
+       red wine on the left, white on the right, rims meeting. -->
+  <defs>
+    <g id="glass">
+      <!-- bowl outline (a cut ring, so the orange shows through the glass) -->
+      <path fill-rule="evenodd" d="M-64 0 C-70 112 -40 196 0 204 C40 196 70 112 64 0 Z M-53 11 C-57 108 -32 184 0 192 C32 184 57 108 53 11 Z"/>
+      <!-- stem + foot -->
+      <rect x="-6" y="200" width="12" height="134" rx="5"/>
+      <ellipse cx="0" cy="338" rx="58" ry="10"/>
+    </g>
+  </defs>
+
+  <!-- left glass, red wine (fuller) -->
+  <g transform="translate(142 74) rotate(14)">
+    <use href="#glass"/>
+    <path d="M-58 86 C-54 150 -30 186 0 192 C30 186 54 150 58 86 C30 98 -30 98 -58 86 Z"/>
+    <!-- stencil bridge: a sliver of light across the wine -->
+    <path d="M-38 118 C-34 146 -22 166 -8 176" fill="none" stroke="#D63A1A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- right glass, white wine -->
+  <g transform="translate(258 74) rotate(-14)">
+    <use href="#glass"/>
+    <path d="M-57 104 C-50 158 -28 187 0 192 C28 187 50 158 57 104 C28 114 -28 114 -57 104 Z"/>
+    <path d="M30 128 C28 152 20 168 8 178" fill="none" stroke="#D63A1A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- clink -->
+  <g fill="none" stroke="#0a0a0a" stroke-width="7" stroke-linecap="round">
+    <path d="M200 52 L200 22"/>
+    <path d="M218 58 L238 34"/>
+    <path d="M182 58 L162 34"/>
+  </g>
+</svg>

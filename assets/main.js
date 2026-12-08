@@ -211,13 +211,10 @@
         t = setInterval(() => { i = (i + 1) % c.images.length; img.src = sm(c.images[i]); }, FLICK_MS - 100);
       };
       const stop = () => { clearInterval(t); t = null; i = 0; img.src = sm(c.cover); };
+      // hover only: on phones the tiles stay on their cover photo (no cycling while scrolling)
       if (canHover) {
         tile.addEventListener("mouseenter", start);
         tile.addEventListener("mouseleave", stop);
-      } else {
-        new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? start() : stop())), {
-          threshold: 0.9,
-        }).observe(tile);
       }
     });
   }
@@ -233,24 +230,47 @@
       { at: phone ? 7 : 13, html: `<a class="cta-tile cta-tile--ink" href="#book"><strong>We don't bite. Promise.</strong><span>Book now →</span></a>` },
     ];
     const frag = document.createDocumentFragment();
-    order.forEach((f, i) => {
-      ctas.filter((x) => x.at === i).forEach((x) => {
-        if (x.flicker) {
-          const d = document.createElement("div");
-          d.className = "flicker";
-          frag.appendChild(d);
-          flicker(d, shuffle(S.ALL), FLICK_MS + 150);
-        } else {
-          const t = document.createElement("template");
-          t.innerHTML = x.html.trim();
-          frag.appendChild(t.content.firstChild);
-        }
-      });
+    const addCta = (x) => {
+      if (x.flicker) {
+        const d = document.createElement("div");
+        d.className = "flicker";
+        frag.appendChild(d);
+        flicker(d, shuffle(S.ALL), FLICK_MS + 150);
+      } else {
+        const t = document.createElement("template");
+        t.innerHTML = x.html.trim();
+        frag.appendChild(t.content.firstChild);
+      }
+    };
+    const addPhoto = (f, colBreak) => {
       const a = document.createElement("a");
       a.innerHTML = `<img src="" alt="" loading="lazy" decoding="async"><span class="tagline"></span>`;
+      if (colBreak) a.classList.add("col-break");
       setTile(a, f);
       frag.appendChild(a);
-    });
+    };
+    if (phone) {
+      // Phones (2 columns): the two CTA cards never touch. "Your brand here" closes the left
+      // column (low left), "We don't bite" is second in the right column (high right).
+      // The split is picked from the photo shapes so both columns come out about even.
+      const tall = (f) => { const [w, h] = sizeOf(f); return h / w; };
+      const total = order.reduce((s, f) => s + tall(f), 0) + 2 * 1.25;
+      let k = 1, best = Infinity;
+      for (let i = 1, left = 1.25 + tall(order[0]); i < order.length - 1; left += tall(order[i++])) {
+        const diff = Math.abs(total - 2 * left);
+        if (diff < best) { best = diff; k = i; }
+      }
+      order.slice(0, k).forEach((f) => addPhoto(f));
+      addCta(ctas[0]);
+      addPhoto(order[k], true);
+      addCta(ctas[1]);
+      order.slice(k + 1).forEach((f) => addPhoto(f));
+    } else {
+      order.forEach((f, i) => {
+        ctas.filter((x) => x.at === i).forEach(addCta);
+        addPhoto(f);
+      });
+    }
     mosaic.appendChild(frag);
     // run once the grid has a real size (background tabs start at 0 wide), and again if the column count changes
     let cols = 0, mt;
