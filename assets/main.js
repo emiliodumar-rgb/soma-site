@@ -456,6 +456,7 @@
             headers: { "Content-Type": "text/plain;charset=utf-8" },
             body: JSON.stringify(payload),
           });
+          if (window.fbq) fbq("track", "Lead", { content_name: "Book a shoot" });
         } else {
           // No endpoint yet: try Netlify Forms, otherwise fall back to email.
           const res = await fetch("/", {
