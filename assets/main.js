@@ -494,6 +494,12 @@
     const prev = S.CLIENTS[(idx - 1 + S.CLIENTS.length) % S.CLIENTS.length];
     const next = S.CLIENTS[(idx + 1) % S.CLIENTS.length];
     document.title = `${c.name} | SOMA Creative Studio`;
+    // per-client description + canonical, so Google sees each project as its own page
+    const setMeta = (sel, make) => { let el = document.head.querySelector(sel); if (!el) { el = make(); document.head.appendChild(el); } return el; };
+    setMeta('meta[name="description"]', () => Object.assign(document.createElement("meta"), { name: "description" }))
+      .content = `${c.name}: photography by SOMA, a Melbourne studio shooting brands, food, venues and events.`;
+    if (found >= 0) setMeta('link[rel="canonical"]', () => Object.assign(document.createElement("link"), { rel: "canonical" }))
+      .href = `${S.siteUrl}/project.html?c=${c.slug}`;
     $("[data-proj-title]").textContent = c.name + ".";
     $("[data-proj-crumb]").textContent = c.name;
     const grid = $("[data-proj-grid]");
